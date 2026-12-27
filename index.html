@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d1c">
+<meta name="description" content="StudentOS helps students plan study sessions, manage assignments, track focus and organise notes in one calm workspace.">
+<title>StudentOS — Your learning system</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="StudentOS home"><span class="logo">S</span><span>STUDENT<span class="cyan">OS</span><small>YOUR LEARNING SYSTEM</small></span></a>
+    <div class="topright"><span class="local-pill"><i></i> SAVED ON THIS DEVICE</span><button class="avatar" aria-label="Profile">U</button></div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar">
+      <p class="eyebrow">WORKSPACE</p>
+      <nav id="nav">
+        <button class="nav active" data-page="home"><b>⌂</b>Overview</button>
+        <button class="nav" data-page="tasks"><b>✓</b>Tasks</button>
+        <button class="nav" data-page="planner"><b>▦</b>Study planner</button>
+        <button class="nav" data-page="focus"><b>◷</b>Focus timer</button>
+        <button class="nav" data-page="notes"><b>▤</b>Notes</button>
+        <button class="nav" data-page="study"><b>✧</b>Study helper</button>
+      </nav>
+      <div class="side-bottom"><span class="tag">FREE PREVIEW</span><p>Your study life, in one focused workspace.</p></div>
+    </aside>
+    <main id="app" tabindex="-1"></main>
+  </div>
+  <nav class="mobile-nav" id="mobileNav">
+    <button class="active" data-page="home"><b>⌂</b><small>Home</small></button><button data-page="tasks"><b>✓</b><small>Tasks</small></button><button data-page="planner"><b>▦</b><small>Plan</small></button><button data-page="focus"><b>◷</b><small>Focus</small></button><button data-page="notes"><b>▤</b><small>Notes</small></button><button data-page="study"><b>✧</b><small>Study</small></button>
+  </nav>
+  <footer>STUDENTOS · EARLY ACCESS · YOUR DATA STAYS IN THIS BROWSER</footer>
+</div>
+<script src="app.js"></script>
+</body></html>
